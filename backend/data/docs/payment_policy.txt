@@ -1,0 +1,36 @@
+PAYMENT POLICY — A2A E-Commerce
+
+1. ACCEPTED METHODS
+   - Stripe: Visa, Mastercard, Amex, Apple Pay, Google Pay.
+   - PayPal: PayPal balance, linked bank account, or card.
+
+2. PAYMENT PROCESSING
+   - Payments are authorised at the time of order placement.
+   - The charge is captured when the order is confirmed for shipment.
+   - Pre-authorisation holds expire after 7 days if not captured.
+
+3. FAILED PAYMENTS
+   - If a payment fails, the customer is notified immediately via email.
+   - The customer may retry payment up to 3 times within 48 hours.
+   - After 3 failed attempts, the order is automatically cancelled.
+   - Common failure reasons: insufficient funds, card expired, bank decline.
+
+4. REFUNDS
+   - Refunds are processed within 5 business days of approval.
+   - Stripe refunds appear on the statement within 5-10 business days.
+   - PayPal refunds are typically instant but may take up to 3 business days.
+   - Partial refunds are available for multi-item orders where only some items are returned.
+
+5. DISPUTES & CHARGEBACKS
+   - Customers should contact us before initiating a chargeback.
+   - We aim to resolve disputes within 48 hours.
+   - Excessive chargebacks may result in account restrictions.
+
+6. CURRENCY
+   - All prices are displayed in GBP (£).
+   - International customers are charged in GBP; currency conversion is handled by their bank.
+
+7. SECURITY
+   - All transactions are processed over TLS 1.3.
+   - We do not store card details — all card data is handled by Stripe/PayPal.
+   - PCI DSS Level 1 compliant payment processing.
